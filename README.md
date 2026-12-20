@@ -36,6 +36,7 @@ Boa parte do que já fiz ainda está sendo trazida para o GitHub. Esta lista cre
 
 | projeto | o que é | stack | atualizado |
 |:--|:--|:--|:--|
+| [**inovacar-radar**](https://github.com/beraymundo/inovacar-radar) | Radar de mapa desatualizado para o CAR (InovaCAR, Desafio 2) | HTML · Python · CSS | dez/2026 |
 | [**Agendamento-Sala**](https://github.com/beraymundo/Agendamento-Sala) | Sistema de agendamento de sala para gestão no IFES Campus Colatina. | - | nov/2026 |
 
 ### Fora do GitHub ou privados
